@@ -14,3 +14,11 @@ playwright-report/
 htmlcov/
 .env
 
+# Generated STQA report deliverables & local reference artifacts
+*.pdf
+*.zip
+ParikshaVinyas_STQA_Overleaf/
+docs/ParikshaVinyas_Overleaf_Project/
+docs/reference_krushi_report/
+
+
