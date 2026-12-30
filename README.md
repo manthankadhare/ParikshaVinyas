@@ -1,6 +1,7 @@
 # ParikshaVinyas (परीक्षाविन्यास)
 ### Smart Examination Hall & Seat Allocation Management System
 **Institution:** UPL University of Sustainable Technology  
+**Live Demo:** [https://pariksha-vinyas.vercel.app](https://pariksha-vinyas.vercel.app)  
 > *Plan Smart. Allocate Fairly. Examine Seamlessly.*
 
 ---
@@ -192,7 +193,15 @@ Documented in `app/models/qa.py` and accessible in the **STQA Defect Tracking** 
 
 ---
 
-## 9. License & Academic Attribution
+## 9. Live Deployment (Vercel)
+
+- **Production URL:** [https://pariksha-vinyas.vercel.app](https://pariksha-vinyas.vercel.app)
+- **Entrypoint:** `wsgi.py` (Python 3.12 pinned via `.python-version`, configured in `vercel.json`)
+- **Database Note:** In the Vercel serverless environment (`VERCEL=1`), SQLite initializes and auto-seeds in `/tmp/parikshavinyas.db` on cold start. For persistent multi-session storage across serverless instances, configure `DATABASE_URL` to a managed Postgres database in Vercel Environment Variables.
+
+---
+
+## 10. License & Academic Attribution
 Developed for the **Software Testing and Quality Assurance (STQA) Mini Project**, Department of Computer Engineering.
 All Rights Reserved &copy; 2026 ParikshaVinyas.
 

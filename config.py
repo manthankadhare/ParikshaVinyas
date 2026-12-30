@@ -18,7 +18,7 @@ class Config:
     
     # Session Configuration
     PERMANENT_SESSION_LIFETIME = timedelta(hours=4)
-    SESSION_COOKIE_SECURE = False  # Set True in production HTTPS
+    SESSION_COOKIE_SECURE = bool(os.environ.get('VERCEL'))  # True on HTTPS Vercel production
     SESSION_COOKIE_HTTPONLY = True
     SESSION_COOKIE_SAMESITE = 'Lax'
     
